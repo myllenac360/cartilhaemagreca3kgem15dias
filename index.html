@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartilha Emagreça 3kg em 15 Dias</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --rose-dark: #7B1D35;
+    --rose-med: #9B2D4E;
+    --rose: #C0526A;
+    --rose-light: #E8A0B0;
+    --rose-pale: #FDF0F3;
+    --rose-ultra: #FFF6F8;
+    --nude: #F5EDE8;
+    --nude-med: #E8D5CC;
+    --terra: #C97C5D;
+    --gold: #C9A96E;
+    --gold-light: #EDD9A3;
+    --sage: #A8B5A2;
+    --text: #2B2B2B;
+    --text-med: #444;
+    --text-light: #777;
+    --white: #fff;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text);
+    background: #fff;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(160deg, #2E0A18 0%, #7B1D35 45%, #9B2D4E 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(192,82,106,0.25) 0%, transparent 55%),
+                radial-gradient(circle at 15% 80%, rgba(201,160,110,0.15) 0%, transparent 45%);
+    pointer-events: none;
+  }
+
+  .hero-circles {
+    position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+  }
+  .hero-circles span {
+    position: absolute; border-radius: 50%;
+    background: rgba(192,82,106,0.1);
+  }
+  .hero-circles span:nth-child(1) { width: 380px; height: 380px; top: -80px; right: -60px; }
+  .hero-circles span:nth-child(2) { width: 220px; height: 220px; bottom: -40px; left: -30px; }
+  .hero-circles span:nth-child(3) { width: 160px; height: 160px; bottom: 60px; right: 80px; background: rgba(201,160,110,0.08); }
+
+  .hero-tag {
+    font-family: 'Nunito', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    background: rgba(201,160,110,0.15);
+    border: 1px solid rgba(201,160,110,0.35);
+    padding: 6px 20px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .hero-pain {
+    font-family: 'Nunito', sans-serif;
+    font-size: clamp(13px, 3vw, 16px);
+    font-weight: 400;
+    color: rgba(255,210,220,0.85);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    position: relative;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 8vw, 72px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.08;
+    margin-bottom: 6px;
+    position: relative;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose-light);
+  }
+
+  .hero-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 4vw, 28px);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--gold-light);
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .hero-divider {
+    width: 60px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 28px;
+  }
+
+  .hero-desc {
+    font-size: clamp(14px, 3vw, 17px);
+    color: rgba(255,228,234,0.9);
+    max-width: 480px;
+    line-height: 1.75;
+    margin-bottom: 44px;
+    position: relative;
+  }
+
+  .hero-cta {
+    position: relative;
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold) 0%, #E8C07A 50%, var(--gold) 100%);
+    color: #2B0A0F;
+    font-family: 'Nunito', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    padding: 20px 48px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 40px rgba(201,169,110,0.45), 0 2px 8px rgba(0,0,0,0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 14px;
+  }
+
+  .hero-cta:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 14px 50px rgba(201,169,110,0.55), 0 4px 12px rgba(0,0,0,0.35);
+  }
+
+  .hero-price-hint {
+    font-size: 13px;
+    color: rgba(255,200,210,0.7);
+    margin-top: 4px;
+  }
+
+  /* ── PAIN SECTION ── */
+  .pain-section {
+    background: var(--rose-ultra);
+    padding: 80px 24px;
+    text-align: center;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(26px, 5vw, 42px);
+    font-weight: 700;
+    color: var(--rose-dark);
+    line-height: 1.25;
+    max-width: 640px;
+    margin: 0 auto 16px;
+  }
+
+  .section-sub {
+    font-size: 16px;
+    color: var(--text-med);
+    max-width: 520px;
+    margin: 0 auto 48px;
+    line-height: 1.7;
+  }
+
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto 48px;
+  }
+
+  .pain-card {
+    background: #fff;
+    border: 1.5px solid var(--nude-med);
+    border-radius: 16px;
+    padding: 24px 20px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pain-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 4px; height: 100%;
+    background: var(--rose);
+  }
+
+  .pain-card .pain-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .pain-card p {
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--text-med);
+    font-weight: 600;
+  }
+
+  .pain-bridge {
+    background: linear-gradient(135deg, var(--rose-dark), var(--rose-med));
+    color: #fff;
+    border-radius: 20px;
+    padding: 36px 32px;
+    max-width: 700px;
+    margin: 0 auto;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(18px, 3.5vw, 24px);
+    font-style: italic;
+    line-height: 1.6;
+  }
+
+  .pain-bridge strong {
+    font-weight: 700;
+    color: var(--gold-light);
+    font-style: normal;
+  }
+
+  /* ── SOLUTION ── */
+  .solution-section {
+    padding: 90px 24px;
+    background: #fff;
+    text-align: center;
+  }
+
+  .product-mockup {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 48px auto;
+    max-width: 860px;
+  }
+
+  .mockup-card {
+    background: linear-gradient(145deg, #7B1D35 0%, #9B2D4E 100%);
+    border-radius: 20px;
+    padding: 32px 24px;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(123,29,53,0.35);
+    transition: transform 0.25s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .mockup-card:hover { transform: translateY(-6px); }
+
+  .mockup-card::before {
+    content: '';
+    position: absolute;
+    width: 160px; height: 160px;
+    border-radius: 50%;
+    background: rgba(192,82,106,0.15);
+    top: -40px; right: -40px;
+  }
+
+  .mockup-card .mc-tag {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+  }
+
+  .mockup-card .mc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+
+  .mockup-card .mc-sub {
+    font-size: 12px;
+    color: rgba(255,210,220,0.8);
+    line-height: 1.5;
+  }
+
+  .mockup-card .mc-badge {
+    display: inline-block;
+    margin-top: 16px;
+    background: rgba(201,160,110,0.25);
+    border: 1px solid rgba(201,160,110,0.5);
+    color: var(--gold-light);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 100px;
+    letter-spacing: 1px;
+  }
+
+  /* ── BENEFITS ── */
+  .benefits-section {
+    background: var(--nude);
+    padding: 80px 24px;
+  }
+
+  .benefits-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .benefits-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 12px;
+    margin-top: 40px;
+    text-align: left;
+  }
+
+  .bl-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #fff;
+    border: 1px solid var(--nude-med);
+    border-radius: 14px;
+    padding: 16px 18px;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--text-med);
+    transition: border-color 0.2s;
+  }
+
+  .bl-item:hover { border-color: var(--rose-light); }
+
+  .bl-icon { font-size: 22px; flex-shrink: 0; margin-top: 1px; }
+
+  .bl-item strong { color: var(--rose-dark); display: block; margin-bottom: 2px; font-size: 14px; }
+
+  /* ── FOR YOU? ── */
+  .foryou-section {
+    padding: 90px 24px;
+    background: #fff;
+    text-align: center;
+  }
+
+  .foryou-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 560px;
+    margin: 40px auto 0;
+    text-align: left;
+  }
+
+  .foryou-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--rose-ultra);
+    border: 1px solid var(--rose-pale);
+    border-radius: 14px;
+    padding: 16px 20px;
+    transition: background 0.2s;
+  }
+
+  .foryou-item:hover { background: var(--rose-pale); }
+
+  .foryou-check {
+    width: 26px; height: 26px;
+    background: var(--rose);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+    font-size: 13px;
+    color: #fff;
+    font-weight: 900;
+  }
+
+  .foryou-item p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  /* ── WHAT'S INSIDE ── */
+  .inside-section {
+    background: linear-gradient(160deg, #2E0A18 0%, #7B1D35 100%);
+    padding: 90px 24px;
+    text-align: center;
+  }
+
+  .inside-section .section-label { color: var(--gold-light); }
+  .inside-section .section-title { color: #fff; }
+  .inside-section .section-sub { color: rgba(255,210,220,0.8); }
+
+  .inside-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .inside-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 24px 18px;
+    text-align: left;
+    backdrop-filter: blur(4px);
+  }
+
+  .inside-card .ic-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 8px;
+  }
+
+  .inside-card h4 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.4;
+    margin-bottom: 6px;
+  }
+
+  .inside-card p {
+    font-size: 12px;
+    color: rgba(255,210,220,0.7);
+    line-height: 1.55;
+  }
+
+  /* ── BONUS ── */
+  .bonus-section {
+    background: var(--nude);
+    padding: 80px 24px;
+    text-align: center;
+  }
+
+  .bonus-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 48px;
+    max-width: 860px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .bonus-card {
+    background: #fff;
+    border: 2px solid var(--gold);
+    border-radius: 18px;
+    padding: 28px 24px;
+    max-width: 260px;
+    text-align: center;
+    position: relative;
+  }
+
+  .bonus-card .bonus-pill {
+    position: absolute;
+    top: -13px;
+    left: 50%; transform: translateX(-50%);
+    background: var(--gold);
+    color: #2B0A0F;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 4px 16px;
+    border-radius: 100px;
+    white-space: nowrap;
+  }
+
+  .bonus-card .bonus-icon { font-size: 36px; margin-bottom: 12px; display: block; }
+
+  .bonus-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--rose-dark);
+    margin-bottom: 8px;
+  }
+
+  .bonus-card p { font-size: 13px; color: var(--text-med); line-height: 1.65; }
+
+  /* ── TESTIMONIALS ── */
+  .test-section {
+    padding: 90px 24px;
+    background: #fff;
+    text-align: center;
+  }
+
+  .test-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 48px auto 0;
+  }
+
+  .test-card {
+    background: var(--rose-ultra);
+    border: 1px solid var(--rose-pale);
+    border-radius: 18px;
+    padding: 28px 24px;
+    text-align: left;
+  }
+
+  .test-stars { color: #FFB800; font-size: 16px; margin-bottom: 12px; }
+
+  .test-card blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .test-card cite {
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    color: var(--rose);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .test-avatar {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--rose-light);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 800;
+    color: var(--rose-dark);
+  }
+
+  /* ── PRICE / CTA ── */
+  .price-section {
+    background: linear-gradient(160deg, #2E0A18 0%, #9B2D4E 100%);
+    padding: 90px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .price-section::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 70% 50%, rgba(201,160,110,0.08), transparent 60%);
+  }
+
+  .price-box {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 28px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 48px 36px;
+    position: relative;
+    backdrop-filter: blur(6px);
+  }
+
+  .price-box .pb-tag {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 6px;
+  }
+
+  .price-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 28px;
+    line-height: 1.3;
+  }
+
+  .price-items {
+    text-align: left;
+    margin-bottom: 32px;
+  }
+
+  .price-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    font-size: 14px;
+    color: rgba(255,220,228,0.9);
+  }
+
+  .price-item .pi-check {
+    width: 20px; height: 20px;
+    background: rgba(201,160,110,0.25);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10px;
+    color: var(--gold-light);
+    flex-shrink: 0;
+  }
+
+  .price-divider {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin: 24px 0;
+  }
+
+  .price-from {
+    font-size: 13px;
+    color: rgba(255,180,196,0.6);
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+
+  .price-main {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 8px;
+  }
+
+  .price-currency {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold-light);
+  }
+
+  .price-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 72px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .price-cents {
+    font-size: 22px;
+    font-weight: 700;
+    color: #fff;
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+
+  .price-note {
+    font-size: 12px;
+    color: rgba(255,200,210,0.65);
+    margin-bottom: 32px;
+  }
+
+  .cta-button {
+    display: block;
+    background: linear-gradient(135deg, var(--gold) 0%, #E8C07A 50%, var(--gold) 100%);
+    color: #2B0A0F;
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 22px 40px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 40px rgba(201,169,110,0.5);
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-bottom: 16px;
+  }
+
+  .cta-button:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 14px 50px rgba(201,169,110,0.6);
+  }
+
+  .cta-secure {
+    font-size: 12px;
+    color: rgba(255,200,210,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  /* ── GUARANTEE ── */
+  .guarantee-section {
+    padding: 70px 24px;
+    background: var(--rose-ultra);
+    text-align: center;
+  }
+
+  .guarantee-box {
+    max-width: 560px;
+    margin: 0 auto;
+    background: #fff;
+    border: 2px solid var(--gold);
+    border-radius: 24px;
+    padding: 40px 36px;
+  }
+
+  .guarantee-icon { font-size: 52px; margin-bottom: 16px; display: block; }
+
+  .guarantee-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--rose-dark);
+    margin-bottom: 14px;
+  }
+
+  .guarantee-box p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--text-med);
+  }
+
+  /* ── FAQ ── */
+  .faq-section {
+    padding: 80px 24px;
+    background: #fff;
+    max-width: 660px;
+    margin: 0 auto;
+  }
+
+  .faq-section .section-title { text-align: center; margin-bottom: 40px; }
+
+  details {
+    border: 1px solid var(--nude-med);
+    border-radius: 14px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+
+  details[open] { box-shadow: 0 4px 20px rgba(155,45,78,0.08); }
+
+  summary {
+    padding: 18px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--rose-ultra);
+    transition: background 0.2s;
+  }
+
+  details[open] summary { background: var(--rose-pale); color: var(--rose-dark); }
+  summary::-webkit-details-marker { display: none; }
+
+  summary::after {
+    content: '+';
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--rose);
+    transition: transform 0.2s;
+    flex-shrink: 0;
+    margin-left: 12px;
+  }
+
+  details[open] summary::after { transform: rotate(45deg); }
+
+  details p {
+    padding: 16px 20px 20px;
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--text-med);
+  }
+
+  /* ── FINAL CTA ── */
+  .final-cta {
+    background: linear-gradient(160deg, #1A0610 0%, #7B1D35 60%, #9B2D4E 100%);
+    padding: 90px 24px;
+    text-align: center;
+  }
+
+  .final-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 46px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.2;
+    max-width: 600px;
+    margin: 0 auto 16px;
+  }
+
+  .final-cta h2 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .final-cta p {
+    font-size: 16px;
+    color: rgba(255,220,228,0.85);
+    max-width: 460px;
+    margin: 0 auto 44px;
+    line-height: 1.7;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0D0308;
+    padding: 30px 24px;
+    text-align: center;
+    font-size: 12px;
+    color: rgba(255,180,196,0.4);
+    line-height: 1.9;
+  }
+
+  /* ── STICKY BAR ── */
+  .sticky-bar {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(90deg, #7B1D35, #9B2D4E);
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 -4px 30px rgba(0,0,0,0.4);
+    z-index: 100;
+    flex-wrap: wrap;
+  }
+
+  .sticky-bar p {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .sticky-bar p span {
+    color: var(--gold-light);
+    font-weight: 800;
+  }
+
+  .sticky-cta {
+    background: var(--gold);
+    color: #2B0A0F;
+    font-weight: 800;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 100px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.2s;
+  }
+
+  .sticky-cta:hover { transform: scale(1.04); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero > * { animation: fadeUp 0.7s ease both; }
+  .hero-tag         { animation-delay: 0.1s; }
+  .hero h1          { animation-delay: 0.25s; }
+  .hero-sub         { animation-delay: 0.35s; }
+  .hero-divider     { animation-delay: 0.4s; }
+  .hero-desc        { animation-delay: 0.5s; }
+  .hero-cta         { animation-delay: 0.65s; }
+  .hero-price-hint  { animation-delay: 0.75s; }
+
+  @media (max-width: 600px) {
+    .hero { padding: 60px 20px 80px; }
+    .price-value { font-size: 58px; }
+    .sticky-bar { flex-direction: column; gap: 10px; padding: 12px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-circles">
+    <span></span><span></span><span></span>
+  </div>
+
+  <div class="hero-tag">Método Comprovado • Para Mulheres</div>
+
+  <p class="hero-pain">
+    Você acorda, olha no espelho e aquela sensação incômoda já aparece. A roupa aperta. A barriga incomoda. E você já tentou tanta coisa...
+  </p>
+
+  <h1>Emagreça <em>3kg</em><br>em 15 Dias</h1>
+  <p class="hero-sub">Sem dietas malucas. Sem sofrimento. Começando hoje.</p>
+
+  <div class="hero-divider"></div>
+
+  <p class="hero-desc">
+    Um plano simples para desinchar, reduzir medidas e voltar a se sentir bem no próprio corpo — com hábitos que você realmente consegue manter.
+  </p>
+
+  <a href="#comprar" class="hero-cta">✨ Quero começar minha transformação</a>
+  <p class="hero-price-hint">Por apenas R$ 57,00 • Acesso imediato</p>
+</section>
+
+<!-- ── DOR DO LEAD ── -->
+<section class="pain-section">
+  <p class="section-label">Você se identifica com isso?</p>
+  <h2 class="section-title">Já tentou de tudo e ainda se sente presa no mesmo lugar?</h2>
+  <p class="section-sub">Você não está sozinha. E o problema nunca foi falta de força de vontade.</p>
+
+  <div class="pain-grid">
+    <div class="pain-card">
+      <span class="pain-icon">😔</span>
+      <p>Você se olha no espelho e não gosta do que vê. A barriga que não sai, a roupa que aperta, a sensação de que o seu corpo não é seu aliado.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">🔄</span>
+      <p>Você já começou várias dietas — e desistiu de todas. Não porque é fraca, mas porque nenhuma era sustentável ou feita pra sua vida real.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">💬</span>
+      <p>Já ouviu um comentário sobre seu corpo que ficou na sua cabeça por dias. Isso machuca — e você merece sentir bem com você mesma.</p>
+    </div>
+    <div class="pain-card">
+      <span class="pain-icon">😩</span>
+      <p>Você está cansada de tentar e não sair do lugar. Cansada da culpa, da frustração, da sensação de que isso nunca vai mudar.</p>
+    </div>
+  </div>
+
+  <div class="pain-bridge">
+    O problema nunca foi você.<br>
+    Foi a abordagem. <strong>Emagrecer não precisa começar com sofrimento —</strong><br>
+    precisa começar com o método certo.
+  </div>
+</section>
+
+<!-- ── SOLUÇÃO ── -->
+<section class="solution-section">
+  <p class="section-label">A Solução</p>
+  <h2 class="section-title">Conheça a Cartilha Completa de Transformação</h2>
+  <p class="section-sub">Um kit completo criado para mulheres que querem resultados reais, com leveza e sem sofrimento.</p>
+
+  <div class="product-mockup">
+    <div class="mockup-card">
+      <p class="mc-tag">Cartilha</p>
+      <p class="mc-title">Emagreça 3kg em 15 Dias</p>
+      <p class="mc-sub">10 capítulos práticos com hábitos aplicáveis no dia a dia</p>
+      <span class="mc-badge">PRINCIPAL</span>
+    </div>
+    <div class="mockup-card">
+      <p class="mc-tag">Bônus #1</p>
+      <p class="mc-title">Planner de Transformação</p>
+      <p class="mc-sub">30+ páginas de acompanhamento diário com check-ins e reflexões</p>
+      <span class="mc-badge">GRÁTIS</span>
+    </div>
+    <div class="mockup-card">
+      <p class="mc-tag">Bônus #2</p>
+      <p class="mc-title">Fridge Tracker</p>
+      <p class="mc-sub">Tabela visual premium para imprimir e colar na geladeira</p>
+      <span class="mc-badge">GRÁTIS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── BENEFÍCIOS ── -->
+<section class="benefits-section">
+  <div class="benefits-inner">
+    <p class="section-label">O que você vai aprender</p>
+    <h2 class="section-title">Tudo que você precisa para começar — e continuar</h2>
+    <p class="section-sub">Sem jargão. Sem complicação. Só o que funciona de verdade.</p>
+
+    <div class="benefits-list">
+      <div class="bl-item"><span class="bl-icon">💧</span><div><strong>Desinchar em dias</strong> — A combinação certa de água e hábitos simples reduz o inchaço visivelmente nos primeiros dias.</div></div>
+      <div class="bl-item"><span class="bl-icon">🍽️</span><div><strong>Montar o prato certo</strong> — Uma lógica simples que funciona em qualquer refeição, sem contar caloria nenhuma.</div></div>
+      <div class="bl-item"><span class="bl-icon">🍫</span><div><strong>Controlar o doce sem culpa</strong> — Entenda por que a vontade aparece e como reduzi-la com estratégia.</div></div>
+      <div class="bl-item"><span class="bl-icon">😴</span><div><strong>Dormir para emagrecer</strong> — O segredo que 90% ignora: o sono regula os hormônios da fome.</div></div>
+      <div class="bl-item"><span class="bl-icon">🏃‍♀️</span><div><strong>Mover sem academia</strong> — Como queimar mais no dia a dia sem 1h de treino intenso.</div></div>
+      <div class="bl-item"><span class="bl-icon">💪</span><div><strong>Se manter firme</strong> — Lidar com comentários, tentações e sabotadores sem entrar em conflito.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PARA QUEM É? ── -->
+<section class="foryou-section">
+  <p class="section-label">Este material é para você se...</p>
+  <h2 class="section-title">Você se reconhece aqui?</h2>
+
+  <div class="foryou-list">
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Está cansada de começar na segunda e desistir na quarta-feira</p>
+    </div>
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Quer emagrecer mas não tem tempo para dietas complicadas</p>
+    </div>
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Se incomoda com a barriga inchada ou as roupas apertando</p>
+    </div>
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Precisa de um plano claro, prático e que caiba na sua rotina real</p>
+    </div>
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Quer se sentir bem no próprio corpo — sem precisar sofrer para isso</p>
+    </div>
+    <div class="foryou-item">
+      <div class="foryou-check">✓</div>
+      <p>Está pronta para dar o primeiro passo — dessa vez de verdade</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── O QUE ESTÁ DENTRO ── -->
+<section class="inside-section">
+  <p class="section-label">Conteúdo completo</p>
+  <h2 class="section-title" style="color:#fff;">O que você recebe dentro da Cartilha</h2>
+  <p class="section-sub">10 capítulos + plano de 15 dias + planner + tracker — tudo em um só lugar.</p>
+
+  <div class="inside-grid" style="margin-top:48px;">
+    <div class="inside-card">
+      <p class="ic-number">Cap. 01</p>
+      <h4>Pare de tentar emagrecer no desespero</h4>
+      <p>O erro que faz você começar do zero toda semana — e como mudar isso agora.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 02</p>
+      <h4>Montando o prato que emagrece</h4>
+      <p>A lógica simples que substitui qualquer cardápio fechado.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 03</p>
+      <h4>O erro dos beliscos invisíveis</h4>
+      <p>O que você come entre as refeições que trava o seu resultado sem você perceber.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 04</p>
+      <h4>Como desinchar em poucos dias</h4>
+      <p>O que causa o inchaço e o que elimina — rápido e sem sofrimento.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 05</p>
+      <h4>O poder da água</h4>
+      <p>Por que beber mais água emagrece — e como criar esse hábito facilmente.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 06</p>
+      <h4>Controle do doce sem culpa</h4>
+      <p>Por que a vontade de doce aparece e estratégias simples para reduzi-la.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 07</p>
+      <h4>Movimento sem academia</h4>
+      <p>Como queimar mais com o que você já tem — sem academia e sem 1h de treino.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 08</p>
+      <h4>Sono e emagrecimento</h4>
+      <p>O detalhe que a maioria ignora e que pode estar travando todo o seu resultado.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 09</p>
+      <h4>Se manter firme</h4>
+      <p>Como lidar com comentários, família, tentações e sabotadores externos.</p>
+    </div>
+    <div class="inside-card">
+      <p class="ic-number">Cap. 10</p>
+      <h4>Montando sua rotina de 15 dias</h4>
+      <p>Como colocar tudo junto em uma rotina simples e que você realmente consegue seguir.</p>
+    </div>
+    <div class="inside-card" style="border-color: rgba(201,160,110,0.4);">
+      <p class="ic-number" style="color:var(--gold-light);">Bônus</p>
+      <h4>Checklist + Plano Dia a Dia</h4>
+      <p>15 dias detalhados com foco, ação, desafio e frase motivacional para cada dia.</p>
+    </div>
+    <div class="inside-card" style="border-color: rgba(201,160,110,0.4);">
+      <p class="ic-number" style="color:var(--gold-light);">Planner</p>
+      <h4>Workbook de Acompanhamento</h4>
+      <p>30+ páginas para registrar sua jornada, manter o foco e sentir o progresso.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── BÔNUS ── -->
+<section class="bonus-section">
+  <p class="section-label">Bônus exclusivos</p>
+  <h2 class="section-title">Você recebe mais 2 presentes sem custo adicional</h2>
+  <p class="section-sub">Materiais premium criados para te ajudar a executar o que aprendeu — todos os dias.</p>
+
+  <div class="bonus-cards">
+    <div class="bonus-card">
+      <div class="bonus-pill">BÔNUS #1 — GRÁTIS</div>
+      <span class="bonus-icon">📒</span>
+      <h3>Planner de Transformação</h3>
+      <p>Workbook completo com 30+ páginas: check-ins diários, tracker de hábitos, espaços de reflexão, medidas antes e depois. Seu diário de transformação.</p>
+    </div>
+    <div class="bonus-card">
+      <div class="bonus-pill">BÔNUS #2 — GRÁTIS</div>
+      <span class="bonus-icon">📌</span>
+      <h3>Fridge Tracker Premium</h3>
+      <p>Tabela visual A4 para imprimir e colar na geladeira. Acompanhe seus 8 hábitos nos 15 dias de forma visual, prática e motivadora.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── DEPOIMENTOS ── -->
+<section class="test-section">
+  <p class="section-label">Resultados reais</p>
+  <h2 class="section-title">O que elas estão dizendo</h2>
+  <p class="section-sub">Resultados que variam de pessoa para pessoa — mas o sentimento é sempre o mesmo: finalmente clareza.</p>
+
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <blockquote>"Comecei sem acreditar muito. No dia 5 já tinha desinchado visivelmente. A barriga estava menor, a roupa vestindo diferente. Pela primeira vez senti que tinha um caminho claro."</blockquote>
+      <cite><div class="test-avatar">AM</div> Ana M. — São Paulo</cite>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <blockquote>"O planner foi o que me manteve firme. Cada dia que eu marcava o check eu sentia que estava progredindo. Nunca tinha durado 15 dias numa mudança antes."</blockquote>
+      <cite><div class="test-avatar">JR</div> Juliana R. — Fortaleza</cite>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <blockquote>"O que me pegou foi a linguagem. Parecia uma amiga me explicando. Sem culpa, sem julgamento. Aprendi mais sobre alimentação aqui do que em anos tentando dieta."</blockquote>
+      <cite><div class="test-avatar">PL</div> Patricia L. — Recife</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ── PREÇO E CTA ── -->
+<section class="price-section" id="comprar">
+  <div class="price-box">
+    <p class="pb-tag">Oferta Especial de Lançamento</p>
+    <h2>Kit Completo de Transformação — 15 Dias</h2>
+
+    <div class="price-items">
+      <div class="price-item"><div class="pi-check">✓</div> Cartilha Emagreça 3kg em 15 Dias (10 capítulos)</div>
+      <div class="price-item"><div class="pi-check">✓</div> Plano de Ação Dia a Dia — 15 dias detalhados</div>
+      <div class="price-item"><div class="pi-check">✓</div> Bônus: Planner de Transformação (30+ páginas)</div>
+      <div class="price-item"><div class="pi-check">✓</div> Bônus: Fridge Tracker Premium para imprimir</div>
+      <div class="price-item"><div class="pi-check">✓</div> Acesso imediato em PDF</div>
+    </div>
+
+    <hr class="price-divider">
+
+    <p class="price-from">De R$ 97,00</p>
+    <div class="price-main">
+      <span class="price-currency">R$</span>
+      <span class="price-value">57</span>
+      <span class="price-cents">,00</span>
+    </div>
+    <p class="price-note">Pagamento único • Sem mensalidade • Acesso para sempre</p>
+
+    <a href="#" class="cta-button">🌸 Quero minha Cartilha agora</a>
+
+    <p class="cta-secure">🔒 Compra segura • Pagamento criptografado</p>
+  </div>
+</section>
+
+<!-- ── GARANTIA ── -->
+<section class="guarantee-section">
+  <div class="guarantee-box">
+    <span class="guarantee-icon">🛡️</span>
+    <h2>Garantia de 7 dias</h2>
+    <p>
+      Se por qualquer motivo você não gostar do material nos primeiros 7 dias após a compra, basta nos enviar uma mensagem e devolveremos 100% do seu dinheiro — sem perguntas, sem burocracia.<br><br>
+      <strong>Você não tem nada a perder. Só a transformar.</strong>
+    </p>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="faq-section">
+  <h2 class="section-title">Perguntas frequentes</h2>
+
+  <details>
+    <summary>Como vou receber o material?</summary>
+    <p>Imediatamente após a confirmação do pagamento, você recebe um e-mail com os links para baixar todos os arquivos em PDF. Acesso imediato, sem esperar.</p>
+  </details>
+
+  <details>
+    <summary>Precisa seguir uma dieta específica?</summary>
+    <p>Não! A cartilha ensina uma lógica de alimentação equilibrada — sem cardápio fechado, sem alimentos proibidos e sem contar calorias. Você aprende a fazer escolhas melhores dentro da sua própria rotina.</p>
+  </details>
+
+  <details>
+    <summary>Os resultados são garantidos?</summary>
+    <p>Os resultados variam de acordo com o corpo, rotina, histórico de saúde e constância de cada pessoa. O material é educativo e foi criado para te dar ferramentas práticas — mas os resultados dependem da sua aplicação.</p>
+  </details>
+
+  <details>
+    <summary>Precisa de academia ou equipamentos?</summary>
+    <p>Não. O capítulo de movimento ensina formas simples de se mover no dia a dia, sem precisar de academia, personal trainer ou qualquer equipamento especial.</p>
+  </details>
+
+  <details>
+    <summary>O planner pode ser impresso?</summary>
+    <p>Sim! Todos os materiais são entregues em PDF de alta resolução, otimizados para impressão. Você pode usar digitalmente ou imprimir em casa ou em uma gráfica.</p>
+  </details>
+
+  <details>
+    <summary>Este material substitui acompanhamento médico?</summary>
+    <p>Não. O material é educativo e não substitui orientação médica ou nutricional. Para condições de saúde específicas, consulte sempre um profissional.</p>
+  </details>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="final-cta">
+  <h2>Você não precisa esperar a <em>segunda-feira</em> para começar.</h2>
+  <p>O seu processo começa no momento em que você decide. E esse momento pode ser agora.</p>
+  <a href="#comprar" class="cta-button" style="max-width:420px; margin:0 auto; display:block;">🌸 Quero começar minha transformação — R$ 57</a>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>© 2026 Cartilha Emagreça 3kg em 15 Dias. Todos os direitos reservados.</p>
+  <p>Este material é educativo e não substitui acompanhamento médico ou nutricional.<br>
+  Resultados variam de acordo com o corpo, rotina e constância de cada pessoa.</p>
+</footer>
+
+<!-- ── STICKY BAR ── -->
+<div class="sticky-bar">
+  <p>Kit Completo de Transformação — <span>R$ 57,00</span> · Acesso imediato</p>
+  <a href="#comprar" class="sticky-cta">🌸 Comprar agora</a>
+</div>
+
+<!-- ── SCHEMA: Article ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cartilha Emagreça 3kg em 15 Dias — Guia Prático de Emagrecimento Feminino",
+  "description": "Um plano simples para desinchar, reduzir medidas e voltar a se sentir bem no próprio corpo sem dietas malucas. Kit completo com cartilha, planner e fridge tracker.",
+  "author": {
+    "@type": "Organization",
+    "name": "Cartilha Emagreça 3kg em 15 Dias"
+  },
+  "datePublished": "2026-01-01",
+  "dateModified": "2026-05-21",
+  "inLanguage": "pt-BR",
+  "about": {
+    "@type": "Thing",
+    "name": "Emagrecimento feminino com hábitos saudáveis"
+  }
+}
+</script>
+
+<!-- ── SCHEMA: FAQPage ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como vou receber o material?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Imediatamente após a confirmação do pagamento, você recebe um e-mail com os links para baixar todos os arquivos em PDF. Acesso imediato, sem esperar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Precisa seguir uma dieta específica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não! A cartilha ensina uma lógica de alimentação equilibrada — sem cardápio fechado, sem alimentos proibidos e sem contar calorias. Você aprende a fazer escolhas melhores dentro da sua própria rotina."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os resultados são garantidos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os resultados variam de acordo com o corpo, rotina, histórico de saúde e constância de cada pessoa. O material é educativo e foi criado para te dar ferramentas práticas — mas os resultados dependem da sua aplicação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Precisa de academia ou equipamentos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O capítulo de movimento ensina formas simples de se mover no dia a dia, sem precisar de academia, personal trainer ou qualquer equipamento especial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O planner pode ser impresso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim! Todos os materiais são entregues em PDF de alta resolução, otimizados para impressão. Você pode usar digitalmente ou imprimir em casa ou em uma gráfica."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Este material substitui acompanhamento médico?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O material é educativo e não substitui orientação médica ou nutricional. Para condições de saúde específicas, consulte sempre um profissional."
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
