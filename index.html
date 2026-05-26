@@ -255,6 +255,49 @@
     font-style: normal;
   }
 
+
+  /* ── MECHANISM ── */
+  .mechanism-section {
+    background: #fff;
+    padding: 84px 24px;
+    text-align: center;
+  }
+  .mechanism-box {
+    max-width: 860px;
+    margin: 42px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    text-align: left;
+  }
+  .mechanism-card {
+    background: var(--rose-ultra);
+    border: 1px solid var(--rose-pale);
+    border-radius: 18px;
+    padding: 24px 22px;
+  }
+  .mechanism-card strong {
+    display: block;
+    color: var(--rose-dark);
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  .mechanism-card p {
+    color: var(--text-med);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .mechanism-warning {
+    max-width: 720px;
+    margin: 34px auto 0;
+    background: linear-gradient(135deg, var(--rose-dark), var(--rose-med));
+    color: #fff;
+    border-radius: 18px;
+    padding: 28px 24px;
+    line-height: 1.7;
+    font-weight: 700;
+  }
+
   /* ── SOLUTION ── */
   .solution-section {
     padding: 90px 24px;
@@ -812,6 +855,47 @@
     color: var(--text-med);
   }
 
+
+  /* ── SECTION CTA ── */
+  .section-cta-wrap {
+    text-align: center;
+    margin-top: 38px;
+    position: relative;
+  }
+
+  .section-cta {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--gold) 0%, #E8C07A 50%, var(--gold) 100%);
+    color: #2B0A0F;
+    font-family: 'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 900;
+    padding: 17px 34px;
+    border-radius: 100px;
+    text-decoration: none;
+    letter-spacing: 0.25px;
+    box-shadow: 0 8px 30px rgba(201,169,110,0.32);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .section-cta:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 12px 42px rgba(201,169,110,0.45);
+  }
+
+  .section-cta-note {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 10px;
+  }
+
+  .inside-section .section-cta-note,
+  .mechanism-section .section-cta-note,
+  .price-section .section-cta-note {
+    color: rgba(255,220,228,0.7);
+  }
+
   /* ── FINAL CTA ── */
   .final-cta {
     background: linear-gradient(160deg, #1A0610 0%, #7B1D35 60%, #9B2D4E 100%);
@@ -854,6 +938,7 @@
 
   /* ── STICKY BAR ── */
   .sticky-bar {
+    display: none;
     position: fixed;
     bottom: 0; left: 0; right: 0;
     background: linear-gradient(90deg, #7B1D35, #9B2D4E);
@@ -908,7 +993,8 @@
   .hero-price-hint  { animation-delay: 0.75s; }
 
   @media (max-width: 600px) {
-    .hero { padding: 60px 20px 80px; }
+    .sticky-bar { display: flex; }
+    .hero { padding: 60px 20px 120px; }
     .price-value { font-size: 58px; }
     .sticky-bar { flex-direction: column; gap: 10px; padding: 12px 16px; }
   }
@@ -922,62 +1008,101 @@
     <span></span><span></span><span></span>
   </div>
 
-  <div class="hero-tag">Método Comprovado • Para Mulheres</div>
+  <div class="hero-tag">Kit Completo de 15 Dias • Para Mulheres Reais</div>
 
   <p class="hero-pain">
-    Você acorda, olha no espelho e aquela sensação incômoda já aparece. A roupa aperta. A barriga incomoda. E você já tentou tanta coisa...
+    Barriga inchada? Roupas apertando? Vontade de doce sabotando tudo? Se parece que seu corpo não responde mais, talvez o problema não seja falta de força de vontade.
   </p>
 
-  <h1>Emagreça <em>3kg</em><br>em 15 Dias</h1>
-  <p class="hero-sub">Sem dietas malucas. Sem sofrimento. Começando hoje.</p>
+  <h1>Desinche, reduza medidas<br>e volte a se sentir <em>bem</em></h1>
+  <p class="hero-sub">Um plano simples de 15 dias — sem dieta maluca, sem sofrimento.</p>
 
   <div class="hero-divider"></div>
 
   <p class="hero-desc">
-    Um plano simples para desinchar, reduzir medidas e voltar a se sentir bem no próprio corpo — com hábitos que você realmente consegue manter.
+    A Cartilha Emagreça 3kg em 15 Dias mostra pequenas ações diárias para ajudar você a reduzir o inchaço, controlar beliscos e criar constância na rotina real.
   </p>
 
-  <a href="https://pay.kiwify.com.br/xIlT7xG" class="hero-cta">🌸 QUERO MEU PLANO AGORA — R$ 27</a>
-  <p class="hero-price-hint">Por apenas R$ 27,00 • Acesso imediato</p>
+  <a href="https://pay.kiwify.com.br/xIlT7xG" class="hero-cta">🌸 QUERO COMEÇAR MEUS 15 DIAS — R$ 27</a>
+  <p class="hero-price-hint">Cartilha + Planner + Checklist • Acesso imediato • R$ 27</p>
 </section>
 
 <!-- ── DOR DO LEAD ── -->
 <section class="pain-section">
   <p class="section-label">Você se identifica com isso?</p>
-  <h2 class="section-title">Já tentou de tudo e ainda se sente presa no mesmo lugar?</h2>
-  <p class="section-sub">Você não está sozinha. E o problema nunca foi falta de força de vontade.</p>
+  <h2 class="section-title">Já tentou emagrecer várias vezes e sente que sempre volta para o mesmo ponto?</h2>
+  <p class="section-sub">Talvez o problema não seja você. Talvez seja tentar seguir planos impossíveis de manter.</p>
 
   <div class="pain-grid">
     <div class="pain-card">
       <span class="pain-icon">😔</span>
-      <p>Você se olha no espelho e não gosta do que vê. A barriga que não sai, a roupa que aperta, a sensação de que o seu corpo não é seu aliado.</p>
+      <p>Barriga inchada, roupas apertando e aquela sensação incômoda ao se olhar no espelho.</p>
     </div>
     <div class="pain-card">
       <span class="pain-icon">🔄</span>
-      <p>Você já começou várias dietas — e desistiu de todas. Não porque é fraca, mas porque nenhuma era sustentável ou feita pra sua vida real.</p>
+      <p>Você começa animada, mas abandona poucos dias depois porque a rotina não suporta restrição extrema.</p>
     </div>
     <div class="pain-card">
       <span class="pain-icon">💬</span>
-      <p>Já ouviu um comentário sobre seu corpo que ficou na sua cabeça por dias. Isso machuca — e você merece sentir bem com você mesma.</p>
+      <p>A vontade de doce, os beliscos e a ansiedade acabam sabotando o que você tentou fazer certo.</p>
     </div>
     <div class="pain-card">
       <span class="pain-icon">😩</span>
-      <p>Você está cansada de tentar e não sair do lugar. Cansada da culpa, da frustração, da sensação de que isso nunca vai mudar.</p>
+      <p>Você está cansada de culpa, frustração e da sensação de que “nada funciona pra mim”.</p>
     </div>
   </div>
 
   <div class="pain-bridge">
-    O problema nunca foi você.<br>
-    Foi a abordagem. <strong>Emagrecer não precisa começar com sofrimento —</strong><br>
-    precisa começar com o método certo.
+    O problema não é falta de vergonha na cara.<br>
+    É tentar vencer no grito. <strong>Emagrecer não precisa começar com sofrimento —</strong><br>
+    precisa começar com ações pequenas que você consegue repetir.
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO SAIR DESSE CICLO COM O PLANO DE 15 DIAS</a>
+    <span class="section-cta-note">Cartilha + planner + checklist para começar hoje.</span>
+  </div>
+
+</section>
+
+
+<!-- ── MECANISMO ── -->
+<section class="mechanism-section">
+  <p class="section-label">Por que esse plano é diferente?</p>
+  <h2 class="section-title">Ele não começa pela restrição. Começa pela constância.</h2>
+  <p class="section-sub">A maioria tenta emagrecer cortando tudo de uma vez. O resultado? Ansiedade, fome, beliscos, culpa e desistência. Criativo, né? Só que ao contrário.</p>
+
+  <div class="mechanism-box">
+    <div class="mechanism-card">
+      <strong>1. Menos inchaço</strong>
+      <p>A cartilha organiza ações simples para melhorar água, escolhas alimentares e rotina — pontos que costumam impactar diretamente a sensação de inchaço.</p>
+    </div>
+    <div class="mechanism-card">
+      <strong>2. Menos sabotagem</strong>
+      <p>Você entende onde os beliscos, o doce e a fome emocional entram no caminho — e como reduzir esses episódios sem viver brigando com a comida.</p>
+    </div>
+    <div class="mechanism-card">
+      <strong>3. Mais acompanhamento</strong>
+      <p>O planner e o checklist deixam o processo visual. Você não fica “tentando lembrar”. Você acompanha, marca, ajusta e continua.</p>
+    </div>
+  </div>
+
+  <div class="mechanism-warning">
+    Não é sobre perfeição. É sobre repetir pequenas ações por 15 dias e parar de depender de motivação milagrosa.
+  </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO APLICAR ESSE MÉTODO SIMPLES NA MINHA ROTINA</a>
+    <span class="section-cta-note">Pequenas ações diárias, sem dieta maluca.</span>
+  </div>
+
 </section>
 
 <!-- ── SOLUÇÃO ── -->
 <section class="solution-section">
   <p class="section-label">A Solução</p>
-  <h2 class="section-title">Conheça a Cartilha Completa de Transformação</h2>
-  <p class="section-sub">Um kit completo criado para mulheres que querem resultados reais, com leveza e sem sofrimento.</p>
+  <h2 class="section-title">Conheça o Kit 15 Dias para Desinchar</h2>
+  <p class="section-sub">Cartilha + Planner + Checklist para transformar intenção em rotina. Sim, rotina. Aquela coisa chata que dá resultado.</p>
 
   <div class="product-mockup">
     <div class="mockup-card">
@@ -999,24 +1124,36 @@
       <span class="mc-badge">GRÁTIS</span>
     </div>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO RECEBER A CARTILHA + BÔNUS AGORA</a>
+    <span class="section-cta-note">Acesso imediato em PDF por R$27.</span>
+  </div>
+
 </section>
 
 <!-- ── BENEFÍCIOS ── -->
 <section class="benefits-section">
   <div class="benefits-inner">
-    <p class="section-label">O que você vai aprender</p>
-    <h2 class="section-title">Tudo que você precisa para começar — e continuar</h2>
-    <p class="section-sub">Sem jargão. Sem complicação. Só o que funciona de verdade.</p>
+    <p class="section-label">O que muda nos seus próximos 15 dias</p>
+    <h2 class="section-title">Menos teoria bonita. Mais ação prática.</h2>
+    <p class="section-sub">Você aprende o que fazer no prato, nos beliscos, na água, no doce, no sono e na constância.</p>
 
     <div class="benefits-list">
-      <div class="bl-item"><span class="bl-icon">💧</span><div><strong>Desinchar em dias</strong> — A combinação certa de água e hábitos simples reduz o inchaço visivelmente nos primeiros dias.</div></div>
-      <div class="bl-item"><span class="bl-icon">🍽️</span><div><strong>Montar o prato certo</strong> — Uma lógica simples que funciona em qualquer refeição, sem contar caloria nenhuma.</div></div>
-      <div class="bl-item"><span class="bl-icon">🍫</span><div><strong>Controlar o doce sem culpa</strong> — Entenda por que a vontade aparece e como reduzi-la com estratégia.</div></div>
-      <div class="bl-item"><span class="bl-icon">😴</span><div><strong>Dormir para emagrecer</strong> — O segredo que 90% ignora: o sono regula os hormônios da fome.</div></div>
-      <div class="bl-item"><span class="bl-icon">🏃‍♀️</span><div><strong>Mover sem academia</strong> — Como queimar mais no dia a dia sem 1h de treino intenso.</div></div>
-      <div class="bl-item"><span class="bl-icon">💪</span><div><strong>Se manter firme</strong> — Lidar com comentários, tentações e sabotadores sem entrar em conflito.</div></div>
+      <div class="bl-item"><span class="bl-icon">💧</span><div><strong>Desinchar em dias</strong> — Aprenda pequenas ações que ajudam a reduzir a sensação de inchaço já no começo do processo.</div></div>
+      <div class="bl-item"><span class="bl-icon">🍽️</span><div><strong>Montar refeições melhores</strong> — Uma lógica simples para comer com mais consciência sem contar calorias.</div></div>
+      <div class="bl-item"><span class="bl-icon">🍫</span><div><strong>Reduzir a vontade de doce</strong> — Entenda o que dispara essa vontade e como agir antes de se sabotar.</div></div>
+      <div class="bl-item"><span class="bl-icon">😴</span><div><strong>Dormir melhor durante o processo</strong> — O sono influencia fome, disposição e constância. Ignorar isso é pedir pra tropeçar.</div></div>
+      <div class="bl-item"><span class="bl-icon">🏃‍♀️</span><div><strong>Se mover sem academia</strong> — Formas simples de aumentar movimento no dia a dia sem depender de treino pesado.</div></div>
+      <div class="bl-item"><span class="bl-icon">💪</span><div><strong>Manter constância</strong> — Como lidar com comentários, tentações e dias ruins sem jogar tudo fora.</div></div>
     </div>
   </div>
+
+    <div class="section-cta-wrap">
+      <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO COMEÇAR A DESINCHAR COM ESSE PLANO</a>
+      <span class="section-cta-note">Plano prático para reduzir inchaço, beliscos e falta de constância.</span>
+    </div>
+
 </section>
 
 <!-- ── PARA QUEM É? ── -->
@@ -1050,76 +1187,58 @@
       <p>Está pronta para dar o primeiro passo — dessa vez de verdade</p>
     </div>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">SIM, ESSE PLANO É PRA MIM</a>
+    <span class="section-cta-note">Feito para mulheres reais, com rotina real.</span>
+  </div>
+
 </section>
 
-<!-- ── O QUE ESTÁ DENTRO ── -->
+<!-- ── TRANSFORMAÇÃO ── -->
 <section class="inside-section">
-  <p class="section-label">Conteúdo completo</p>
-  <h2 class="section-title" style="color:#fff;">O que você recebe dentro da Cartilha</h2>
-  <p class="section-sub">10 capítulos + plano de 15 dias + planner + tracker — tudo em um só lugar.</p>
+  <p class="section-label">O plano na prática</p>
+  <h2 class="section-title" style="color:#fff;">O que muda nos seus próximos 15 dias</h2>
+  <p class="section-sub">Não é sobre decorar teoria. É sobre seguir pequenas ações diárias que ajudam você a sair do ciclo de tentativa, culpa e desistência.</p>
 
   <div class="inside-grid" style="margin-top:48px;">
     <div class="inside-card">
-      <p class="ic-number">Cap. 01</p>
-      <h4>Pare de tentar emagrecer no desespero</h4>
-      <p>O erro que faz você começar do zero toda semana — e como mudar isso agora.</p>
+      <p class="ic-number">Mudança 01</p>
+      <h4>Desinche nos primeiros dias</h4>
+      <p>Entenda os hábitos silenciosos que aumentam retenção, barriga estufada e desconforto diário — e ajuste sua rotina sem radicalismo.</p>
     </div>
     <div class="inside-card">
-      <p class="ic-number">Cap. 02</p>
-      <h4>Montando o prato que emagrece</h4>
-      <p>A lógica simples que substitui qualquer cardápio fechado.</p>
+      <p class="ic-number">Mudança 02</p>
+      <h4>Controle a vontade de doce sem sofrer</h4>
+      <p>Aprenda estratégias simples para reduzir beliscos, compulsão por açúcar e aquela sensação de “estraguei tudo de novo”.</p>
     </div>
     <div class="inside-card">
-      <p class="ic-number">Cap. 03</p>
-      <h4>O erro dos beliscos invisíveis</h4>
-      <p>O que você come entre as refeições que trava o seu resultado sem você perceber.</p>
+      <p class="ic-number">Mudança 03</p>
+      <h4>Monte refeições que ajudam a reduzir medidas</h4>
+      <p>Sem cardápio impossível, sem contar calorias e sem cortar tudo que você gosta. Uma lógica prática para comer melhor na vida real.</p>
     </div>
     <div class="inside-card">
-      <p class="ic-number">Cap. 04</p>
-      <h4>Como desinchar em poucos dias</h4>
-      <p>O que causa o inchaço e o que elimina — rápido e sem sofrimento.</p>
+      <p class="ic-number">Mudança 04</p>
+      <h4>Faça seu corpo colaborar com você</h4>
+      <p>Hidratação, sono e movimento simples trabalhando a seu favor — sem academia obrigatória e sem treinos intermináveis.</p>
     </div>
     <div class="inside-card">
-      <p class="ic-number">Cap. 05</p>
-      <h4>O poder da água</h4>
-      <p>Por que beber mais água emagrece — e como criar esse hábito facilmente.</p>
-    </div>
-    <div class="inside-card">
-      <p class="ic-number">Cap. 06</p>
-      <h4>Controle do doce sem culpa</h4>
-      <p>Por que a vontade de doce aparece e estratégias simples para reduzi-la.</p>
-    </div>
-    <div class="inside-card">
-      <p class="ic-number">Cap. 07</p>
-      <h4>Movimento sem academia</h4>
-      <p>Como queimar mais com o que você já tem — sem academia e sem 1h de treino.</p>
-    </div>
-    <div class="inside-card">
-      <p class="ic-number">Cap. 08</p>
-      <h4>Sono e emagrecimento</h4>
-      <p>O detalhe que a maioria ignora e que pode estar travando todo o seu resultado.</p>
-    </div>
-    <div class="inside-card">
-      <p class="ic-number">Cap. 09</p>
-      <h4>Se manter firme</h4>
-      <p>Como lidar com comentários, família, tentações e sabotadores externos.</p>
-    </div>
-    <div class="inside-card">
-      <p class="ic-number">Cap. 10</p>
-      <h4>Montando sua rotina de 15 dias</h4>
-      <p>Como colocar tudo junto em uma rotina simples e que você realmente consegue seguir.</p>
+      <p class="ic-number">Mudança 05</p>
+      <h4>Pare de começar do zero toda semana</h4>
+      <p>O plano te guia com pequenas ações para manter constância mesmo nos dias corridos, quando a motivação resolve tirar férias. Clássico.</p>
     </div>
     <div class="inside-card" style="border-color: rgba(201,160,110,0.4);">
-      <p class="ic-number" style="color:var(--gold-light);">Bônus</p>
-      <h4>Checklist + Plano Dia a Dia</h4>
-      <p>15 dias detalhados com foco, ação, desafio e frase motivacional para cada dia.</p>
-    </div>
-    <div class="inside-card" style="border-color: rgba(201,160,110,0.4);">
-      <p class="ic-number" style="color:var(--gold-light);">Planner</p>
-      <h4>Workbook de Acompanhamento</h4>
-      <p>30+ páginas para registrar sua jornada, manter o foco e sentir o progresso.</p>
+      <p class="ic-number" style="color:var(--gold-light);">Execução</p>
+      <h4>Plano visual de 15 dias para simplesmente seguir</h4>
+      <p>Cartilha, planner e checklist trabalham juntos para você acompanhar progresso, marcar seus hábitos e enxergar sua evolução.</p>
     </div>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO SEGUIR MEUS PRÓXIMOS 15 DIAS COM CLAREZA</a>
+    <span class="section-cta-note">Cartilha, planner e checklist para executar sem adivinhar.</span>
+  </div>
+
 </section>
 
 <!-- ── BÔNUS ── -->
@@ -1142,6 +1261,12 @@
       <p>Tabela visual A4 para imprimir e colar na geladeira. Acompanhe seus 8 hábitos nos 15 dias de forma visual, prática e motivadora.</p>
     </div>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO A CARTILHA COM OS BÔNUS INCLUSOS</a>
+    <span class="section-cta-note">Planner + Fridge Tracker inclusos no kit.</span>
+  </div>
+
 </section>
 
 <!-- ── DEPOIMENTOS ── -->
@@ -1167,13 +1292,19 @@
       <cite><div class="test-avatar">PL</div> Patricia L. — Recife</cite>
     </div>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO SENTIR ESSA EVOLUÇÃO NOS MEUS 15 DIAS</a>
+    <span class="section-cta-note">Comece hoje com o kit completo por R$27.</span>
+  </div>
+
 </section>
 
 <!-- ── PREÇO E CTA ── -->
 <section class="price-section" id="comprar">
   <div class="price-box">
-    <p class="pb-tag">🔥 Oferta de Lançamento — Preço Especial</p>
-    <h2>Kit Completo de Transformação — 15 Dias</h2>
+    <p class="pb-tag">🔥 Acesso imediato — Kit completo</p>
+    <h2>Tudo que você precisa para os próximos 15 dias</h2>
 
     <div class="price-items">
       <div class="price-item"><div class="pi-check">✓</div> Cartilha Emagreça 3kg em 15 Dias (10 capítulos)</div>
@@ -1193,7 +1324,7 @@
     </div>
     <p class="price-note">Pagamento único • Sem mensalidade • Acesso para sempre</p>
 
-    <a href="https://pay.kiwify.com.br/xIlT7xG" class="cta-button">🌸 QUERO MEU PLANO AGORA — R$ 27</a>
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="cta-button">🌸 QUERO COMEÇAR MEUS 15 DIAS — R$ 27</a>
 
     <p class="cta-secure">🔒 Compra segura • Pagamento criptografado</p>
   </div>
@@ -1209,6 +1340,12 @@
       <strong>Você não tem nada a perder. Só a transformar.</strong>
     </p>
   </div>
+
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">QUERO COMEÇAR COM GARANTIA DE 7 DIAS</a>
+    <span class="section-cta-note">Sem risco: você tem 7 dias para testar o material.</span>
+  </div>
+
 </section>
 
 <!-- ── FAQ ── -->
@@ -1216,41 +1353,86 @@
   <h2 class="section-title">Perguntas frequentes</h2>
 
   <details>
+    <summary>Preciso fazer academia para ter resultado?</summary>
+    <p>
+      Não. A Cartilha foi pensada justamente para mulheres com rotina corrida, pouco tempo ou que simplesmente não gostam de academia.
+      Você vai aprender formas simples de se movimentar no dia a dia, sem depender de treinos intensos, equipamentos ou personal trainer.
+      O foco é criar hábitos sustentáveis que cabem na sua rotina real.
+    </p>
+  </details>
+
+  <details>
+    <summary>Preciso seguir uma dieta restrita ou cortar tudo que gosto?</summary>
+    <p>
+      Não. Esse não é mais um plano baseado em restrição extrema.
+      A proposta da Cartilha é ensinar uma forma mais equilibrada e prática de fazer melhores escolhas alimentares, controlar excessos e reduzir comportamentos que sabotam seus resultados.
+      Sem cardápio impossível. Sem terrorismo alimentar. Sem passar fome.
+    </p>
+  </details>
+
+  <details>
+    <summary>Esse material serve mesmo se eu já tentei várias vezes e nunca consegui manter?</summary>
+    <p>
+      Sim — inclusive esse é exatamente o perfil de muitas mulheres que procuram esse material.
+      A proposta não é exigir perfeição, mas mostrar um caminho mais simples e aplicável para criar constância com pequenas ações diárias.
+      Se você está cansada de começar e parar, esse plano foi pensado justamente para isso.
+    </p>
+  </details>
+
+  <details>
+    <summary>Em quanto tempo começo a perceber diferença?</summary>
+    <p>
+      Cada corpo responde de um jeito, então os resultados podem variar.
+      Mas muitas mulheres começam a perceber mudanças como menos inchaço, mais leveza e maior sensação de controle já nos primeiros dias, especialmente quando aplicam o plano com consistência.
+    </p>
+  </details>
+
+  <details>
+    <summary>Preciso imprimir os materiais para usar?</summary>
+    <p>
+      Não obrigatoriamente.
+      Todos os materiais são entregues em PDF e podem ser acessados diretamente pelo celular, tablet ou computador.
+      Se você preferir imprimir o planner e o checklist para acompanhar visualmente sua evolução, também pode — mas não é obrigatório.
+    </p>
+  </details>
+
+  <details>
     <summary>Como vou receber o material?</summary>
-    <p>Imediatamente após a confirmação do pagamento, você recebe um e-mail com os links para baixar todos os arquivos em PDF. Acesso imediato, sem esperar.</p>
+    <p>
+      Após a confirmação do pagamento, você recebe acesso aos arquivos em PDF para baixar e começar.
+      É digital, simples e imediato. Sem esperar entrega, sem frete e sem enrolação.
+    </p>
   </details>
 
   <details>
-    <summary>Precisa seguir uma dieta específica?</summary>
-    <p>Não! A cartilha ensina uma lógica de alimentação equilibrada — sem cardápio fechado, sem alimentos proibidos e sem contar calorias. Você aprende a fazer escolhas melhores dentro da sua própria rotina.</p>
+    <summary>E se eu comprar e perceber que não era o que eu esperava?</summary>
+    <p>
+      Você está protegida pela garantia de 7 dias.
+      Se dentro desse período você sentir que o material não faz sentido para você, basta solicitar o reembolso e devolveremos 100% do valor pago.
+      Sem burocracia. Sem complicação. Sem risco para você.
+    </p>
   </details>
 
   <details>
-    <summary>Os resultados são garantidos?</summary>
-    <p>Os resultados variam de acordo com o corpo, rotina, histórico de saúde e constância de cada pessoa. O material é educativo e foi criado para te dar ferramentas práticas — mas os resultados dependem da sua aplicação.</p>
+    <summary>Este material substitui acompanhamento médico ou nutricional?</summary>
+    <p>
+      Não. O material é educativo e não substitui orientação médica ou nutricional.
+      Para condições de saúde específicas, uso de medicamentos, gestação, doenças crônicas ou qualquer restrição individual, consulte um profissional de saúde.
+    </p>
   </details>
 
-  <details>
-    <summary>Precisa de academia ou equipamentos?</summary>
-    <p>Não. O capítulo de movimento ensina formas simples de se mover no dia a dia, sem precisar de academia, personal trainer ou qualquer equipamento especial.</p>
-  </details>
+  <div class="section-cta-wrap">
+    <a href="https://pay.kiwify.com.br/xIlT7xG" class="section-cta">TIREI MINHAS DÚVIDAS, QUERO MEU PLANO AGORA</a>
+    <span class="section-cta-note">Acesso imediato à Cartilha Emagreça 3kg em 15 Dias.</span>
+  </div>
 
-  <details>
-    <summary>O planner pode ser impresso?</summary>
-    <p>Sim! Todos os materiais são entregues em PDF de alta resolução, otimizados para impressão. Você pode usar digitalmente ou imprimir em casa ou em uma gráfica.</p>
-  </details>
-
-  <details>
-    <summary>Este material substitui acompanhamento médico?</summary>
-    <p>Não. O material é educativo e não substitui orientação médica ou nutricional. Para condições de saúde específicas, consulte sempre um profissional.</p>
-  </details>
 </section>
 
 <!-- ── FINAL CTA ── -->
 <section class="final-cta">
-  <h2>Você não precisa esperar a <em>segunda-feira</em> para começar.</h2>
-  <p>O seu processo começa no momento em que você decide. E esse momento pode ser agora.</p>
-  <a href="https://pay.kiwify.com.br/xIlT7xG" class="cta-button" style="max-width:420px; margin:0 auto; display:block;">🌸 QUERO MEU PLANO AGORA — R$ 27</a>
+  <h2>Daqui 15 dias você pode continuar no mesmo lugar… ou agradecer por ter começado <em>hoje</em>.</h2>
+  <p>A decisão não precisa ser perfeita. Precisa ser tomada. Comece com um plano simples e acompanhe sua evolução dia após dia.</p>
+  <a href="https://pay.kiwify.com.br/xIlT7xG" class="cta-button" style="max-width:420px; margin:0 auto; display:block;">🌸 QUERO COMEÇAR MEUS 15 DIAS — R$ 27</a>
 </section>
 
 <!-- ── FOOTER ── -->
@@ -1266,20 +1448,18 @@
   <a href="https://pay.kiwify.com.br/xIlT7xG" class="sticky-cta">🌸 Comprar agora</a>
 </div>
 
-<!-- ── SCHEMA: Article ── -->
+<!-- ── SCHEMA: WebPage ── -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Cartilha Emagreça 3kg em 15 Dias — Guia Prático de Emagrecimento Feminino",
+  "@type": "WebPage",
+  "name": "Cartilha Emagreça 3kg em 15 Dias",
   "description": "Um plano simples para desinchar, reduzir medidas e voltar a se sentir bem no próprio corpo sem dietas malucas. Kit completo com cartilha, planner e fridge tracker.",
   "author": {
     "@type": "Organization",
     "name": "Cartilha Emagreça 3kg em 15 Dias"
   },
-  "datePublished": "2026-01-01",
-  "dateModified": "2026-05-21",
-  "inLanguage": "pt-BR",
+    "inLanguage": "pt-BR",
   "about": {
     "@type": "Thing",
     "name": "Emagrecimento feminino com hábitos saudáveis"
@@ -1293,54 +1473,14 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Como vou receber o material?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Imediatamente após a confirmação do pagamento, você recebe um e-mail com os links para baixar todos os arquivos em PDF. Acesso imediato, sem esperar."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Precisa seguir uma dieta específica?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Não! A cartilha ensina uma lógica de alimentação equilibrada — sem cardápio fechado, sem alimentos proibidos e sem contar calorias. Você aprende a fazer escolhas melhores dentro da sua própria rotina."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Os resultados são garantidos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Os resultados variam de acordo com o corpo, rotina, histórico de saúde e constância de cada pessoa. O material é educativo e foi criado para te dar ferramentas práticas — mas os resultados dependem da sua aplicação."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Precisa de academia ou equipamentos?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Não. O capítulo de movimento ensina formas simples de se mover no dia a dia, sem precisar de academia, personal trainer ou qualquer equipamento especial."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "O planner pode ser impresso?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sim! Todos os materiais são entregues em PDF de alta resolução, otimizados para impressão. Você pode usar digitalmente ou imprimir em casa ou em uma gráfica."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Este material substitui acompanhamento médico?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Não. O material é educativo e não substitui orientação médica ou nutricional. Para condições de saúde específicas, consulte sempre um profissional."
-      }
-    }
+    {"@type":"Question","name":"Preciso fazer academia para ter resultado?","acceptedAnswer":{"@type":"Answer","text":"Não. A Cartilha foi pensada para mulheres com rotina corrida, pouco tempo ou que não gostam de academia. Ela ensina formas simples de se movimentar no dia a dia sem depender de treinos intensos, equipamentos ou personal trainer."}},
+    {"@type":"Question","name":"Preciso seguir uma dieta restrita ou cortar tudo que gosto?","acceptedAnswer":{"@type":"Answer","text":"Não. A proposta da Cartilha é ensinar uma forma equilibrada e prática de fazer melhores escolhas alimentares, controlar excessos e reduzir comportamentos que sabotam seus resultados, sem cardápio impossível, sem terrorismo alimentar e sem passar fome."}},
+    {"@type":"Question","name":"Esse material serve mesmo se eu já tentei várias vezes e nunca consegui manter?","acceptedAnswer":{"@type":"Answer","text":"Sim. A proposta não é exigir perfeição, mas mostrar um caminho simples e aplicável para criar constância com pequenas ações diárias. Se você está cansada de começar e parar, esse plano foi pensado para isso."}},
+    {"@type":"Question","name":"Em quanto tempo começo a perceber diferença?","acceptedAnswer":{"@type":"Answer","text":"Cada corpo responde de um jeito e os resultados podem variar. Muitas mulheres começam a perceber menos inchaço, mais leveza e maior sensação de controle nos primeiros dias, especialmente quando aplicam o plano com consistência."}},
+    {"@type":"Question","name":"Preciso imprimir os materiais para usar?","acceptedAnswer":{"@type":"Answer","text":"Não obrigatoriamente. Todos os materiais são entregues em PDF e podem ser acessados pelo celular, tablet ou computador. Se preferir imprimir o planner e o checklist, também pode."}},
+    {"@type":"Question","name":"Como vou receber o material?","acceptedAnswer":{"@type":"Answer","text":"Após a confirmação do pagamento, você recebe acesso aos arquivos em PDF para baixar e começar. É digital, simples e imediato."}},
+    {"@type":"Question","name":"E se eu comprar e perceber que não era o que eu esperava?","acceptedAnswer":{"@type":"Answer","text":"Você está protegida pela garantia de 7 dias. Se dentro desse período sentir que o material não faz sentido para você, pode solicitar o reembolso de 100% do valor pago."}},
+    {"@type":"Question","name":"Este material substitui acompanhamento médico ou nutricional?","acceptedAnswer":{"@type":"Answer","text":"Não. O material é educativo e não substitui orientação médica ou nutricional. Para condições de saúde específicas, uso de medicamentos, gestação, doenças crônicas ou restrições individuais, consulte um profissional de saúde."}}
   ]
 }
 </script>
